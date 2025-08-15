@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <title>Thanabat-website</title>
+</head>
+<body>
+    <h1>หน้าแนะนำตัวของฉัน</h1>
+
+    <img src="529683188_936802935296665_1699698523872052829_n.jpg" alt="รูปภาพของฉัน" width="150">
+    <p>สวัสดีครับ/ค่ะ! นี่คือหน้าเว็บแนะนำตัวของฉัน ยินดีตอนรับครับ</p>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">ข้อมูลส่วนตัว</th>
+            </tr>
+        </thead>
+        <tbody>
+ 			<tr>
+                <td>รหัสประจำตัว</td>
+                <td> 683380578-8</td>
+            </tr>
+            <tr>
+                <td>ชื่อ</td>
+                <td>ธนบัตร อุดามาร</td>
+            </tr>
+            <tr>
+                <td>อีเมล</td>
+                <td>thanabat.u@kkumail.com</td>
+            </tr>
+            <tr>
+                <td>ความสนใจ</td>
+                <td>เล่นเกม,ฟังเพลง,อาหาร,อ่านหนังสือ</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+
+    <style>
+body {
+            background-color: #1085f2;
+            font-family: Itim, sans-serif;
+        }
+        h1 {
+            color: #C0AFE2;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            /* กำหนดความกว้างของรูปภาพ */
+            height: 200px;
+            /* กำหนดความสูงของรูปภาพ */
+            border: 10px solid #73c0ff;
+            /* เพิ่มขอบสีฟ้าทึบขนาด 5px */
+            border-radius: 50%;
+            /* ทำให้รูปภาพเป็นวงกลม */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* เพิ่มเงาให้รูปภาพ */
+            display: block;
+            /* จัดให้รูปภาพอยู่คนละบรรทัดกับข้อความ */
+            margin: 20px auto;
+            /* จัดให้อยู่กึ่งกลางหน้าเว็บ */
+        }
+
+        table {
+            width: 80%;
+            /* กำหนดความกว้างของตาราง */
+            border-collapse: collapse;
+            /* รวมเส้นขอบของเซลล์ให้เป็นเส้นเดียว */
+            margin: 20px auto;
+            /* จัดให้อยู่กึ่งกลางหน้าเว็บ */
+            background-color: #d7e9f8;
+        }
+        th, td {
+            border: 1px solid #555555;
+            /* เพิ่มเส้นขอบเซลล์ */
+            padding: 12px;
+            /* เพิ่มระยะห่างภายในเซลล์ */
+        }
+        th {
+            background-color: #1da3f0;
+            /* สีพื้นหลังของหัวตาราง */
+            color: white;
+            /* สีตัวอักษรของหัวตาราง */
+        }
+        tr:nth-child(even) {
+            background-color: #8ddaf1;
+            /* สลับสีพื้นหลังของแถว เพื่อให้อ่านง่ายขึ้น */
+        }
+    </style>
+</head>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สุ่มตัวเลข 3 หลัก</title>
+    <style>
+        /* ตกแต่งกล่องหลัก */
+        .rbox {
+            width: 350px; /* ขยายขนาดขึ้น 50% จากปกติ (300px --> 450px สมมุติเดิม) */
+            padding: 30px;
+            margin: 10px auto;
+            text-align: center;
+            background-color: #e0f7ff; /* โทนฟ้าอ่อน */
+            border: 2px solid #00aaff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 170, 255, 0.3);
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* ปุ่มสำหรับสุ่มตัวเลข */
+        button {
+            font-size: 1.5em; /* เพิ่มขนาดฟอนต์ขึ้น 50% */
+            padding: 15px 30px;
+            background-color: #00aaff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        /* เมื่อเอาเมาส์ไปวางบนปุ่ม */
+        button:hover {
+            background-color: #007acc;
+        }
+
+        /* แสดงเลขที่สุ่มได้ */
+        #num {
+            margin-top: 25px;
+            font-size: 4em; /* ขนาดใหญ่ขึ้น */
+            font-weight: bold;
+            color: #007acc;
+        }
+    </style>
+</head>
+<body>
+
+   <!-- กล่องแสดงผลสุ่ม -->
+<div class="rbox"> 
+    <!-- ปุ่มที่ผู้ใช้กดเพื่อเริ่มสุ่มเลข -->
+    <button onclick="start_random()">กดเพื่อสุ่มตัวเลข 6 หลัก</button>
+
+    <!-- ตำแหน่งแสดงเลขสุ่ม -->
+    <div id="num">------</div>
+</div>
+
+<script>
+    let n = 0;
+    let numElem = document.getElementById("num");
+
+    // สีที่ใช้ (สุ่มหรือกำหนดไว้ก็ได้)
+    const colors = ["red", "blue", "green", "orange", "purple", "teal"];
+
+    function start_random(){
+        if(n > 0) return;
+        n = 50;
+        next_number();
+    }
+
+    function next_number(){
+        // สุ่มเลข 6 หลัก และเติม 0 ข้างหน้าให้ครบ
+        let r = Math.floor(Math.random() * 1000000).toString().padStart(6, '0');
+
+        // สร้าง HTML ที่ตัวเลขแต่ละตัวมีสีต่างกัน
+        let html = "";
+        for(let i = 0; i < 6; i++){
+            html += `<span style="color: ${colors[i]}">${r[i]}</span>`;
+        }
+
+        // แสดงผล
+        numElem.innerHTML = html;
+
+        n--;
+        if(n > 0){
+            setTimeout(next_number, 150 - n);
+        }
+    }
+</script>
+
+
+
+
